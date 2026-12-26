@@ -1,0 +1,9 @@
+[package]
+name = "opk-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+opk-core = { path = "../opk-core" }
+serde_json = "1"
